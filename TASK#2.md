@@ -15,7 +15,7 @@
 
 
 
-### **components of a proposal**
+### **Components of a Proposal**
 
 目标：实现匿名或实名回帖的相关功能。
 主要组成：
