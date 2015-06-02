@@ -12,8 +12,13 @@
 
 
 ### **初步的Web应用用户界面**
-
-
+![主页](http://i1.tietuku.com/f4f4f66c2aeeeae9.jpg)
+![导航](http://i1.tietuku.com/2c534bee1d2d84c3.jpg)
+![匿名模块](http://i1.tietuku.com/5b3eb88bcdda6537.jpg)
+![日常模块](http://i1.tietuku.com/1418680de321bfc6.jpg)
+![注册界面](http://i1.tietuku.com/5b7497c99504674f.jpg)
+![用户界面](http://i1.tietuku.com/5786d8a56da1a36f.jpg)
+![密码修改](http://i1.tietuku.com/6dd9eacf31b85eb5.jpg)
 
 ### **软硬件环境**:   
 WEB浏览器。 PC
@@ -81,3 +86,9 @@ WEB浏览器。 PC
 ### **项目完成后的维护责任：**
 
 近期对数据库进行更新；对界面排版进行优化；对违反网络文明的帖子进行删除
+
+***
+
+***
+
+***
