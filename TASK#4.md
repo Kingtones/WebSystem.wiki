@@ -1,4 +1,4 @@
-### ** Use Case Diagram**
+### **Use Case Diagram**
 
 ![](http://i1.tietuku.com/66b82100350f844c.png)
 
