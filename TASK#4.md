@@ -1,3 +1,3 @@
 ### ** 用例图**
 
-![](localhost:\\C:\Users\Administrator\Desktop\大三下\WebE\task4\navigation.png)
+![](http://i1.tietuku.com/66b82100350f844c.png)
