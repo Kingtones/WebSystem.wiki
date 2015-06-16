@@ -7,7 +7,7 @@ C（controller）：控制器，用来实现PHP逻辑处理，调用M层和C层�
  因为项目使用PHP进行开发，所以采用了PHP的轻量级MVC框架——CodeIgniter。
 在CI框架本身的类库和方法的基础上，完成项目的实现。
 下面是项目的一些主要架构设计
-![](http://image.baidu.com/detail/newindex?col=&tag=&pn=0&pid=24816059303&aid=408595979&user_id=413365817&setid=-1&sort=0&newsPn=&star=&fr=&from=2)
+![](file:///C:/Users/Ruo/Desktop/QQ%E5%9B%BE%E7%89%8720150617000657.jpg)
 
 
 
